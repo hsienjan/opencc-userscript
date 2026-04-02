@@ -1,0 +1,42 @@
+[
+  {
+    "id": "rule_example_custom_1",
+    "enabled": true,
+    "priority": 100,
+    "type": "custom",
+    "direction": "cn->tw",
+    "site": "*",
+    "match": "后台",
+    "replace": "後台"
+  },
+  {
+    "id": "rule_example_custom_2",
+    "enabled": true,
+    "priority": 100,
+    "type": "custom",
+    "direction": "cn->tw",
+    "site": "*",
+    "match": "支持",
+    "replace": "支援"
+  },
+  {
+    "id": "rule_example_exclude_1",
+    "enabled": true,
+    "priority": 100,
+    "type": "exclude",
+    "direction": "*",
+    "site": "*",
+    "match": "OpenAI",
+    "replace": ""
+  },
+  {
+    "id": "rule_example_postfix_1",
+    "enabled": true,
+    "priority": 90,
+    "type": "postfix",
+    "direction": "cn->tw",
+    "site": "*",
+    "match": "算法",
+    "replace": "演算法"
+  }
+]
